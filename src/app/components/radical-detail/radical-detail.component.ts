@@ -17,22 +17,22 @@ import { StrokeOrderAnimationComponent } from '../stroke-order-animation/stroke-
       </a>
 
       <!-- Radical Info Card -->
-      <div class="card p-8 flex flex-col md:flex-row items-center gap-8 relative">
+      <div class="card p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8 relative">
         <!-- Favorite Star -->
         <button (click)="toggleFavorite()" 
-                class="absolute top-4 right-4 text-3xl transition-transform active:scale-125">
+                class="absolute top-4 right-4 text-2xl md:text-3xl transition-transform active:scale-125 z-10">
           {{ isFavorite ? '⭐' : '☆' }}
         </button>
 
-        <div class="text-9xl font-han text-gray-800 dark:text-white">{{ radical.radical }}</div>
+        <div class="text-8xl md:text-9xl font-han text-gray-800 dark:text-white">{{ radical.radical }}</div>
         <div class="flex-grow space-y-2 text-center md:text-left">
-          <div class="flex flex-col md:flex-row md:items-baseline gap-2 md:gap-4">
-            <h2 class="text-4xl font-black text-duo-green uppercase tracking-wide">{{ radical.pinyin }}</h2>
-            <div class="bg-gray-100 dark:bg-slate-700 px-3 py-1 rounded-full text-xs font-bold text-gray-500 dark:text-gray-300 w-fit mx-auto md:mx-0">
+          <div class="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-4">
+            <h2 class="text-3xl md:text-4xl font-black text-duo-green uppercase tracking-wide">{{ radical.pinyin }}</h2>
+            <div class="bg-gray-100 dark:bg-slate-700 px-3 py-1 rounded-full text-[10px] md:text-xs font-bold text-gray-500 dark:text-gray-300 w-fit mx-auto md:mx-0">
               {{ radical.strokes }} nét
             </div>
           </div>
-          <p class="text-xl text-gray-500 dark:text-gray-400 font-medium">{{ radical.meaningVi }}</p>
+          <p class="text-lg md:text-xl text-gray-500 dark:text-gray-400 font-medium">{{ radical.meaningVi }}</p>
         </div>
       </div>
 

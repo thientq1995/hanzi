@@ -39,7 +39,7 @@ import { FormsModule } from '@angular/forms';
       </div>
 
       <!-- Grid -->
-      <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-3">
+      <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-2 md:gap-4">
         <app-radical-card *ngFor="let r of filteredRadicals" [radical]="r"></app-radical-card>
       </div>
 
