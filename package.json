@@ -5,7 +5,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "deploy": "ng build --base-href /hanzi-master/ && npx ngh --dir=dist/hanzi-master/browser",
+    "deploy": "ng build --base-href /hanzi/ && npx ngh --dir=dist/hanzi-master/browser",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

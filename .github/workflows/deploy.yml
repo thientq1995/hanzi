@@ -24,7 +24,7 @@ jobs:
 
       - name: Build
         run: |
-          npm run build -- --base-href /hanzi-master/
+          npm run build -- --base-href /hanzi/
           cp dist/hanzi-master/browser/index.html dist/hanzi-master/browser/404.html
 
       - name: Deploy
