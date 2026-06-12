@@ -12,7 +12,10 @@ import { CommonModule } from '@angular/common';
       <header class="bg-white border-b border-gray-200 dark:bg-slate-800 dark:border-slate-700 sticky top-0 z-50">
         <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
           <div class="flex items-center gap-8">
-            <h1 routerLink="/" class="text-2xl font-black text-duo-green tracking-tight cursor-pointer">HanziMaster</h1>
+            <div class="flex items-baseline gap-2">
+              <h1 routerLink="/" class="text-2xl font-black text-duo-green tracking-tight cursor-pointer">HanziMaster</h1>
+              <span class="text-[10px] font-black bg-duo-green/10 text-duo-green px-1.5 py-0.5 rounded-md">v1.1</span>
+            </div>
             
             <!-- Desktop Nav -->
             <nav class="hidden md:flex items-center gap-6">
